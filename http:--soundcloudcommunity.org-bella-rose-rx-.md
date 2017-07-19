@@ -1,0 +1,3 @@
+Good idea. Remember a good quality vitamin pill, extra vitamin D and lactic acid bacteria, which strengthens the immune system and prevents allergies. Be sure to keep your body active <a href="http://soundcloudcommunity.org/bella-rose-rx/">Bella Rose RX</a> Make exercise that you like and that fits your body. For example. be swimming, dancing, yoga or walking. The exercise is very important for your blood sugar so you will have fewer cravings. It also strengthens your muscles, avoiding genes from your soft tissue. .
+
+http://soundcloudcommunity.org/bella-rose-rx/
